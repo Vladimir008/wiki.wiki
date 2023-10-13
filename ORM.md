@@ -1,4 +1,4 @@
-#Выборка данных 
+# Выборка данных 
 <pre>
  BookTable::getList(array(
        'select' => array(

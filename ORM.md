@@ -44,7 +44,7 @@ $arBaseGroup = \E24\Module\Entity\BaseUserTarifTable::getList([
 	'limit' => 1,
 ])->fetchAll();
 </pre>
-##Фильтр Query
+## Фильтр Query
 <pre>
 $QueryFilter =  Query::filter()
 				->where('TYPE',null)

@@ -44,3 +44,15 @@ $arBaseGroup = \E24\Module\Entity\BaseUserTarifTable::getList([
 	'limit' => 1,
 ])->fetchAll();
 </pre>
+##Фильтр Query
+<pre>
+$QueryFilter =  Query::filter()
+				->where('TYPE',null)
+				->whereIn('GROUP_ID',$arGroups)
+				->whereColumn("ID","BASE_ID");
+$arBase = \E24\Module\Entity\BaseUserAllTable::getList([
+	'filter'=>$QueryFilter,
+	'select' => ['*',"TF_" => 'TF'],
+	'limit' => 1000,
+])->fetchAll();
+</pre>
